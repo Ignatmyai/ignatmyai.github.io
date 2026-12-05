@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Игнат Анцукевич — продукты на ИИ-агентах</title>
+<meta name="description" content="Портфолио: живой интернет-магазин, ИИ-операционная система для бизнеса, совет из пяти ИИ-экспертов и другие продукты, собранные командой ИИ-агентов.">
+<meta property="og:title" content="Игнат Анцукевич — продукты на ИИ-агентах">
+<meta property="og:description" content="Живые продукты, собранные командой ИИ-агентов: магазин, ИИ-ОС для бизнеса, совет ИИ-экспертов.">
+<meta property="og:image" content="assets/council.jpg">
+<style>
+:root,[data-theme="dark"]{--bg:#0b0d12;--bg2:#10131a;--panel:#141822;--panel2:#1a1f2b;--line:#252b38;--text:#e8ebf2;--muted:#8b93a7;--brand:#7c8cff;--brand2:#a78bfa;--ok:#34d399;--warn:#fbbf24;color-scheme:dark}
+[data-theme="light"]{--bg:#f6f7fb;--bg2:#eef0f6;--panel:#fff;--panel2:#f4f6fb;--line:#e2e6ef;--text:#161a23;--muted:#646d82;--brand:#4f5ff0;--brand2:#7c5cf0;--ok:#0f9f6e;--warn:#b7791f;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Inter","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}
+.dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand2));box-shadow:0 6px 18px rgba(124,140,255,.35)}
+.navr{display:flex;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);cursor:pointer;text-decoration:none;font:inherit;font-size:14px;color:var(--text);transition:border-color .15s}
+.btn:hover{border-color:var(--brand)}
+.btn.primary{border:none;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand2))}
+.btn.ghost{background:transparent}
+header.hero{padding:88px 0 56px}
+.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.03em;margin:14px 0 18px;max-width:900px;background:linear-gradient(120deg,var(--text) 35%,var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 28px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.stat{padding:16px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:13.5px}
+section{padding:40px 0}
+h2{font-size:30px;letter-spacing:-.02em;margin:6px 0 24px}
+.card{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center;padding:26px;margin-bottom:22px;border-radius:22px;background:var(--panel);border:1px solid var(--line)}
+.card:nth-child(even) .shot{order:-1}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel2);aspect-ratio:16/10}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.tag{font-size:12px;padding:3px 9px;border-radius:99px;background:var(--panel2);color:var(--muted)}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.live{color:var(--ok)}.beta{color:var(--warn)}.oss{color:var(--brand)}
+.card h3{font-size:24px;margin:8px 0 6px;letter-spacing:-.01em}
+.card p{color:var(--muted);margin:0 0 10px}
+.card ul{margin:0 0 14px;padding-left:18px}
+.card li{margin:4px 0}
+.links{display:flex;gap:8px;flex-wrap:wrap}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.how div{padding:20px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.how b{display:block;margin-bottom:6px}
+.how p{margin:0;color:var(--muted);font-size:14.5px}
+.contact{text-align:center;padding:56px 26px;border-radius:24px;background:linear-gradient(135deg,color-mix(in srgb,var(--brand) 16%,var(--panel)),var(--panel));border:1px solid var(--line)}
+.contact p{color:var(--muted);max-width:600px;margin:8px auto 22px}
+footer{padding:30px 0 50px;color:var(--muted);font-size:13px;text-align:center}
+[data-en]{display:none!important}
+html[lang="en"] [data-ru]{display:none!important}
+html[lang="en"] [data-en]{display:revert!important}
+@media (max-width:860px){.card{grid-template-columns:1fr}.card:nth-child(even) .shot{order:0}.stats,.how{grid-template-columns:1fr 1fr}header.hero{padding-top:48px}}
+@media (prefers-reduced-motion:no-preference){.card,.stat,.how div{animation:rise .5s ease both}@keyframes rise{from{opacity:0;transform:translateY(8px)}}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#"><span class="dot"></span><span>Ignat Antsukevich</span></a>
+  <div class="navr">
+    <a class="btn ghost" href="#projects"><span data-ru>Проекты</span><span data-en>Projects</span></a>
+    <button class="btn ghost" id="lang">EN</button>
+    <button class="btn ghost" id="theme" aria-label="theme">◐</button>
+    <a class="btn" href="https://github.com/Ignatmyai" target="_blank" rel="noreferrer">GitHub</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="eyebrow" data-ru>Предприниматель · строю продукты с командой ИИ-агентов</span>
+  <span class="eyebrow" data-en>Founder · I ship products with a team of AI agents</span>
+  <h1 data-ru>Я не пишу код руками. Я управляю командой ИИ, которая его пишет.</h1>
+  <h1 data-en>I don't write code by hand. I run the AI team that does.</h1>
+  <p class="lead" data-ru>За несколько месяцев — живой интернет-магазин с оплатой и ботом, ИИ-операционная система для малого бизнеса в бете и открытый «совет» из пяти ИИ-экспертов. Ниже — что работает, что в бете и чему я научился.</p>
+  <p class="lead" data-en>In a few months: a live online shop with payments and a bot, an AI operating system for small businesses in beta, and an open-source "council" of five AI experts. Below: what is live, what is in beta, and what I learned.</p>
+  <div class="links">
+    <a class="btn primary" href="#projects"><span data-ru>Смотреть проекты</span><span data-en>See projects</span></a>
+    <a class="btn" href="https://ignatmyai.github.io/ai-council/?demo=1" target="_blank" rel="noreferrer"><span data-ru>Демо Совета ИИ</span><span data-en>AI Council demo</span></a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>5</b><span data-ru>продуктов</span><span data-en>products</span></div>
+    <div class="stat"><b>1</b><span data-ru>живой магазин с реальными оплатами</span><span data-en>live shop with real payments</span></div>
+    <div class="stat"><b>200+</b><span data-ru>релизов беты APHELON</span><span data-en>APHELON beta releases</span></div>
+    <div class="stat"><b>4</b><span data-ru>компьютера с ИИ-агентами</span><span data-en>PCs running AI agents</span></div>
+  </div>
+</div></header>
+
+<section id="projects"><div class="wrap">
+  <span class="eyebrow" data-ru>Проекты</span><span class="eyebrow" data-en>Projects</span>
+  <h2 data-ru>Что сделано</h2><h2 data-en>What I built</h2>
+
+  <article class="card">
+    <div>
+      <span class="status oss" data-ru>Открытый код</span><span class="status oss" data-en>Open source</span>
+      <h3>MY AI Council</h3>
+      <p data-ru>Пять сильных моделей в ролях архитектора, критика, исследователя, бизнеса и рисков разбирают сложное решение, спорят и выдают одну карточку решения с особым мнением.</p>
+      <p data-en>Five frontier models play Architect, Critic, Researcher, Business and Risk, argue over a hard decision and return one Decision Card that keeps the minority view.</p>
+      <ul data-ru><li>Жёсткий потолок расходов: превысить лимит невозможно</li><li>Кворум: при слабой базе карточка не выдаётся</li><li>Работает прямо в браузере, ключ не уходит на сервер</li></ul>
+      <ul data-en><li>Hard spending cap that cannot be exceeded</li><li>Quorum: no card on a weak basis</li><li>Runs in the browser; your key never hits a server</li></ul>
+      <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">OpenRouter</span><span class="tag">multi-agent</span></div>
+      <div class="links">
+        <a class="btn primary" href="https://ignatmyai.github.io/ai-council/?demo=1" target="_blank" rel="noreferrer"><span data-ru>Открыть демо</span><span data-en>Open demo</span></a>
+        <a class="btn" href="https://github.com/Ignatmyai/ai-council" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+    <div class="shot"><img src="assets/council.jpg" alt="MY AI Council" loading="lazy"></div>
+  </article>
+
+  <article class="card">
+    <div>
+      <span class="status live" data-ru>Работает · реальные заказы</span><span class="status live" data-en>Live · real orders</span>
+      <h3>ANTS Flowers</h3>
+      <p data-ru>Интернет-магазин цветов для бизнеса моей жены: витрина, корзина, оплата через Т-Банк и СБП, кабинет менеджера со статусами заказов и Telegram-бот, который присылает заказы и помогает заводить карточки букетов с фото.</p>
+      <p data-en>A flower shop for my wife's business: storefront, cart, T-Bank and SBP payments, a manager cabinet with order statuses, and a Telegram bot that sends orders and helps create bouquet cards from photos.</p>
+      <div class="tags"><span class="tag">e-commerce</span><span class="tag">payments</span><span class="tag">Telegram bot</span><span class="tag">PWA</span></div>
+      <div class="links"><a class="btn primary" href="https://antsflowers.ru" target="_blank" rel="noreferrer">antsflowers.ru</a></div>
+    </div>
+    <div class="shot"><img src="assets/ants.jpg" alt="ANTS Flowers" loading="lazy"></div>
+  </article>
+
+  <article class="card">
+    <div>
+      <span class="status beta" data-ru>Бета · пилот</span><span class="status beta" data-en>Beta · pilot</span>
+      <h3>APHELON</h3>
+      <p data-ru>ИИ-операционная система для малого бизнеса: владелец говорит или пишет короткую команду — «какие заказы сегодня требуют внимания», «сделай отчёт», — система берёт данные бизнеса, строит план, просит одобрения и делает.</p>
+      <p data-en>An AI operating system for small businesses: the owner says or types a short command — "which orders need attention today", "make a report" — and the system reads the business data, plans, asks for approval, and does it.</p>
+      <ul data-ru><li>Голос и текст, телефон и компьютер</li><li>Одобрение перед каждым действием</li><li>Память, расписания, отчёты, публикация постов</li></ul>
+      <ul data-en><li>Voice and text, phone and desktop</li><li>Approval before every action</li><li>Memory, schedules, reports, post publishing</li></ul>
+      <div class="tags"><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">voice</span><span class="tag">LLM orchestration</span></div>
+      <div class="links"><a class="btn" href="https://aphelon.ru" target="_blank" rel="noreferrer">aphelon.ru</a></div>
+    </div>
+    <div class="shot"><img src="assets/aphelon.jpg" alt="APHELON" loading="lazy"></div>
+  </article>
+
+  <article class="card">
+    <div>
+      <span class="status beta" data-ru>Бета</span><span class="status beta" data-en>Beta</span>
+      <h3>LEVANTO</h3>
+      <p data-ru>Мастерская контента: следите за сильными авторами, разбирайте их ролики по кадрам и превращайте находки в свои сценарии, клипы и посты.</p>
+      <p data-en>A content workshop: follow strong creators, break their videos down frame by frame, and turn what you find into your own scripts, clips and posts.</p>
+      <div class="tags"><span class="tag">Reels</span><span class="tag">video analysis</span><span class="tag">content</span></div>
+      <div class="links"><a class="btn" href="https://app.levanto.io" target="_blank" rel="noreferrer">app.levanto.io</a></div>
+    </div>
+    <div class="shot"><img src="assets/levanto.jpg" alt="LEVANTO" loading="lazy"></div>
+  </article>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow" data-ru>Как я работаю</span><span class="eyebrow" data-en>How I work</span>
+  <h2 data-ru>Команда ИИ-агентов вместо отдела разработки</h2><h2 data-en>A team of AI agents instead of a dev department</h2>
+  <div class="how">
+    <div><b data-ru>Роли, а не чат</b><b data-en>Roles, not a chat</b><p data-ru>Организатор, архитектор, исполнитель и независимый проверяющий — отдельные агенты Claude и Codex на нескольких компьютерах.</p><p data-en>Organizer, architect, builder and an independent checker are separate Claude and Codex agents across several machines.</p></div>
+    <div><b data-ru>Готово = работает живьём</b><b data-en>Done = works live</b><p data-ru>Задача закрыта, только когда проверена на настоящем сервере по сценарию клиента, а не по отчёту агента.</p><p data-en>A task is closed only when it passes the customer scenario on the real server, not when an agent says so.</p></div>
+    <div><b data-ru>Одна версия правды</b><b data-en>One version of truth</b><p data-ru>Один кандидат, один релиз в день, проверка до показа владельцу. Ошибку увидел — починил — перепроверил.</p><p data-en>One candidate, one release a day, checked before the owner sees it. See a bug, fix it, re-test.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="contact">
+    <h2 data-ru>Нужен ИИ-агент для вашего бизнеса?</h2><h2 data-en>Need an AI agent for your business?</h2>
+    <p data-ru>Помогаю внедрить ИИ-ассистента, агентов для заявок, маркетплейсов и рутины офиса — на том же подходе, что в проектах выше.</p>
+    <p data-en>I help businesses adopt AI assistants and agents for leads, marketplaces and office routine — the same approach as the projects above.</p>
+    <div class="links" style="justify-content:center">
+      <a class="btn primary" href="https://github.com/Ignatmyai" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </div>
+</div></section>
+
+<footer>© 2026 Ignat Antsukevich</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var s=JSON.parse(localStorage.getItem("pf")||"{}");if(s.lang)root.lang=s.lang;if(s.theme)root.dataset.theme=s.theme;}catch(e){}
+  var q=new URLSearchParams(location.search);if(q.get("lang"))root.lang=q.get("lang");if(q.get("theme"))root.dataset.theme=q.get("theme");
+  function save(){try{localStorage.setItem("pf",JSON.stringify({lang:root.lang,theme:root.dataset.theme}))}catch(e){}}
+  function sync(){document.getElementById("lang").textContent=root.lang==="en"?"RU":"EN";document.title=root.lang==="en"?"Ignat Antsukevich — products built with AI agents":"Игнат Анцукевич — продукты на ИИ-агентах";}
+  document.getElementById("lang").onclick=function(){root.lang=root.lang==="en"?"ru":"en";sync();save();};
+  document.getElementById("theme").onclick=function(){root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";save();};
+  sync();
+})();
+</script>
+</body>
+</html>
